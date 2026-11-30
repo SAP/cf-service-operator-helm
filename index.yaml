@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   cf-service-operator:
   - apiVersion: v2
+    appVersion: v0.5.27
+    created: "2026-11-30T07:25:16.109242144Z"
+    description: A Helm chart for https://github.com/sap/cf-service-operator
+    digest: e842a843f5bfec7a8d43abef8015690532ff97453819f2fc997ca6e59cbc7166
+    name: cf-service-operator
+    type: application
+    urls:
+    - https://github.com/SAP/cf-service-operator-helm/releases/download/0.5.37/cf-service-operator-0.5.37.tgz
+    version: 0.5.37
+  - apiVersion: v2
     appVersion: v0.5.26
     created: "2026-10-12T09:43:07.380454522Z"
     description: A Helm chart for https://github.com/sap/cf-service-operator
@@ -641,4 +651,4 @@ entries:
     urls:
     - https://github.com/SAP/cf-service-operator-helm/releases/download/0.3.0/cf-service-operator-0.3.0.tgz
     version: 0.3.0
-generated: "2026-10-12T09:43:07.379774868Z"
+generated: "2026-11-30T07:25:16.108837651Z"
